@@ -564,4 +564,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Musashiii03/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## Database
+|  |
+| ------- |
+| [1882-the-number-of-employees-which-report-to-each-employee](https://github.com/Musashiii03/leetcode-solutions/tree/master/1882-the-number-of-employees-which-report-to-each-employee) |
 <!---LeetCode Topics End-->
